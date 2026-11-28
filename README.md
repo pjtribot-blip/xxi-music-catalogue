@@ -8,7 +8,7 @@ Cette version couvre le **catalogue complet** : 59 œuvres — matériel orchest
 
 ## Champs
 
-Chaque œuvre comporte : compositeur, titre, sous-titre, collection (*Ravel Edition* ou *XXI Music Publishing*), numéro de volume le cas échéant, type d'édition, effectif, durée en minutes, ISMN, mode d'acquisition (`vente` ou `location`), disponibilité. S'y ajoutent : catégorie (`orchestre`, `concerto`, `voix`, `chambre`, `piano`), portée (`Création` ou `Patrimoine`), année, notes, lien vers la fiche œuvre du site (`page`), libellés anglais (bloc `en`) et, le cas échéant, enregistrements.
+Chaque œuvre comporte : compositeur, titre, sous-titre, collection (*Ravel Edition* ou *XXI Music Publishing*), numéro de volume le cas échéant, type d'édition, effectif, durée en minutes, ISMN, identifiant Wikidata (`wikidata`), mode d'acquisition (`vente` ou `location`), disponibilité. S'y ajoutent : catégorie (`orchestre`, `concerto`, `voix`, `chambre`, `piano`), portée (`Création` ou `Patrimoine`), année, notes, lien vers la fiche œuvre du site (`page`), libellés anglais (bloc `en`) et, le cas échéant, enregistrements.
 
 Ce fichier est la **source unique** du catalogue : les pages catalogue et bibliothèque d'orchestre de 21music-publishing.com en sont générées.
 
