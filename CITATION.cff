@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Pour citer ce catalogue. / To cite this catalogue."
+type: dataset
+title: "Catalogue XXI Music Publishing — Ravel Edition (open data)"
+authors:
+  - name: "XXI Music Publishing"
+  - family-names: Tribot
+    given-names: Pierre-Jean
+    affiliation: XXI Music Publishing
+    orcid: "https://orcid.org/0009-0002-0112-4155"
+license: CC-BY-4.0
+repository-code: "https://github.com/pjtribot-blip/xxi-music-catalogue"
+url: "https://www.21music-publishing.com"
+keywords:
+  - music publishing
+  - Maurice Ravel
+  - Ravel Edition
+  - critical edition

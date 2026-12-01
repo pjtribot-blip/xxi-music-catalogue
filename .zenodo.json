@@ -1,0 +1,39 @@
+{
+  "upload_type": "dataset",
+  "title": "Catalogue XXI Music Publishing — Ravel Edition (open data)",
+  "description": "<p>Catalogue des éditions musicales de <strong>XXI Music Publishing</strong> et de sa collection <strong>Ravel Edition</strong>, en données ouvertes : 59 œuvres (matériel orchestral, concertos, voix, musique de chambre, piano solo). Chaque œuvre porte compositeur, titre, collection, volume, type d'édition, effectif, durée, ISMN, identifiant Wikidata, mode d'acquisition (vente ou location), disponibilité et, le cas échéant, les enregistrements réalisés d'après l'édition.</p><p>Chaque version déposée sur Zenodo est un état daté du catalogue. Le fichier est la source des pages catalogue de https://www.21music-publishing.com.</p><p><em>Open-data catalogue of XXI Music Publishing and its Ravel Edition imprint: 59 works with composer, title, edition type, instrumentation, duration, ISMN, Wikidata identifier, sale or rental, and recordings made from the edition. Each Zenodo version is a dated snapshot.</em></p>",
+  "creators": [
+    {
+      "name": "XXI Music Publishing"
+    },
+    {
+      "name": "Tribot, Pierre-Jean",
+      "affiliation": "XXI Music Publishing",
+      "orcid": "0009-0002-0112-4155"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "fra",
+  "keywords": [
+    "music publishing",
+    "édition musicale",
+    "Maurice Ravel",
+    "Ravel Edition",
+    "critical edition",
+    "édition critique",
+    "orchestral materials",
+    "ISMN",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.21music-publishing.com",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://github.com/pjtribot-blip/xxi-music-catalogue",
+      "relation": "isSupplementTo"
+    }
+  ]
+}
