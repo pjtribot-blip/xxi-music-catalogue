@@ -1,5 +1,7 @@
 # Catalogue XXI Music Publishing — Ravel Edition (open data)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24722962.svg)](https://doi.org/10.5281/zenodo.24722962)
+
 Catalogue des éditions musicales de **XXI Music Publishing** et de sa collection **Ravel Edition**, exposé en données ouvertes pour être lu, cité et résolu par les humains comme par les agents logiciels.
 
 Cette version couvre le **catalogue complet** : 59 œuvres — matériel orchestral, concertos, voix, musique de chambre et piano solo.
